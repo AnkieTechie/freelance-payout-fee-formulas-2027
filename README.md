@@ -34,7 +34,7 @@ NetTarget   = NetUSD * MidMarketFxRate
 ### Worked Example — $2,500 USD → GBP (at `0.7821`)
 - **Wise:** `£1,938.83` (`$21.00` total cost / `0.84%`)
 - **Payoneer:** `£1,887.31` (`$86.88` total cost / `3.48%`)
-- **Stripe:** `£1,850.58` (`$133.83` total cost / `5.35%`)
+- **Stripe (UK non-EU card 3.15% + £0.20 + 2% FX):** `£1,855.59` (`$127.43` total cost / `5.10%`)
 - **PayPal:** `£1,803.57` (`$193.94` total cost / `7.76%`)
 
 ---
@@ -49,7 +49,7 @@ GrossInvoice = (TargetNet + FixedFee) / (1 - PctFee - FxMarkupPct)
 
 For **$1,000 net** on domestic US rails:
 - **Stripe (~2.9% + $0.30):** invoice **`$1,030.18`**
-- **PayPal (~3.49% + $0.30):** invoice **`$1,036.47`**
+- **PayPal (~3.49% + $0.49):** invoice **`$1,036.47`**
 
 ---
 
